@@ -7,3 +7,9 @@ Prérequis
 
 - Docker Desktop
 - Docker Compose (inclus dans Docker Desktop)
+
+
+```bash
+git clone https://github.com/charlyl-b/Projet_Vapeur_Virtualisation.git
+cd Projet_Vapeur_Virtualisation
+docker compose up --build
